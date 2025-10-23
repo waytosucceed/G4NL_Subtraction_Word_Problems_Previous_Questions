@@ -1,0 +1,32 @@
+[
+  {
+    "questionNo": "Q1",
+    "question": "What is 100 − 30?",
+    "options": ["70", "80", "60", "90"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q2",
+    "question": "What is 500 − 100?",
+    "options": ["600", "500", "400", "300"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q3",
+    "question": "There were 1,000 apples in the warehouse. 300 were sold. How many are left?",
+    "options": ["800", "600", "700", "900"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q4",
+    "question": "A shop had 2,000 balloons. After the party, only 1,250 remained. How many were used?",
+    "options": ["850", "750", "800", "950"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q5",
+    "question": "Subtract 1,000 from 1,237.",
+    "options": ["137", "117", "147", "237"],
+    "correct": 3
+  }
+]
